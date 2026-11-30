@@ -1,0 +1,20 @@
+{
+ "title": "Board decisions — Mon Nov 30, 2026",
+ "items": [
+  {
+   "text": "Turn on two-factor sign-in for Railway",
+   "summary": "Railway 2FA is off, and Railway holds the PrintFlow database and every production key, so one stolen password reaches everything. It's about 15 minutes in Railway's account settings, then check that the Google and GitHub logins that reach Railway have 2FA too. Free.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Reconnect the LNB, Visa and Sapphire bank feeds in QuickBooks",
+   "summary": "QuickBooks shows Visa at $7,876.05 and Sapphire at $11,553.57, but the banks show Visa x1792 at $81,643.81 ($20.7K left, due 12/22), Sapphire $12,573.64 and LNB $78,723.48. The feeds look disconnected, so margin numbers are blind. Free. CFO re-pulls 24 hours after you reconnect, before any bookkeeper ask.",
+   "rec": "Do it."
+  },
+  {
+   "text": "OK the DTF tracking plan and name who does the daily Quatro check",
+   "summary": "Answer to your 11/23 ask: split V1 and V2 in PrintFlow, one daily care check with a named owner, check Caldera's own print log, and retire the markdown log (0 entries ever). 22 DTF jobs finished since 11/23 at 2.9 hours median, but job #121669 sat 44.5 hours waiting to press after a 4.1-hour print. COO pulls the Caldera logs first.",
+   "rec": "Do it. Put the name in the note."
+  }
+ ]
+}
