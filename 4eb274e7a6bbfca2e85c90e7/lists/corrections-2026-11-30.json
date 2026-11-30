@@ -1,0 +1,45 @@
+{
+ "title": "Rules from last week's corrections — Mon Nov 30, 2026",
+ "items": [
+  {
+   "text": "If I can do it, I do it — no steps, no 'I can't see it'",
+   "summary": "You said 'don't be lazy' 5 times this week, even though the 11/21 do-the-work rule is already live: I sent a PrintFlow sign-in form when I already had access (11/23). I said I couldn't see what's left of the Cursor $200 (11/24). I gave you steps for Gemini Neon instead of checking it myself (11/27). I told you what to ask the spa instead of calling them (11/28). Trisha's bot answered the Henckels warranty question from one search (11/25). New check before every reply goes out: 'Does this hand Sean a step, a question or a form I could handle myself with the Vault, box Chrome, a call or 3 more paths?' If yes, do it first. This goes into fleet rule 2's self-check.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Warranty, policy and price answers: the maker's own page plus 2 more sources",
+   "summary": "From Trisha's bot on the Henckels rust/warranty question (11/25). Before answering, read the brand's own warranty or policy page, then at least 2 other sources, and link them. This goes in fleet rule 2.",
+   "rec": "Do it."
+  },
+  {
+   "text": "When you say stop, every bot stops until you lift it",
+   "summary": "On 11/25 a bot fixing your Cursor display name restarted the Mac Chrome bridge after you'd said stop, and left 3 tabs open. The bridge lock is on Rosey's card now. This makes it a fleet rule: a stop from you goes in a lock file that every bot checks before it touches that thing, and only you lift it.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Tabs left open twice after the close-tabs rule (confirm, no new rule)",
+   "summary": "9 Twilio windows (11/24) and 3 Cursor tabs (11/25), both after the 11/19 rule. The fix is already in every job card as of 11/24–25: a tab snapshot before each Chrome job, cleanup after, and 'closed' only counts once the tab list shows it. Do it = keep that as the fix. Drop = you want something stricter.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Logo asks get real logos, not tee designs (carried from 11/23)",
+   "summary": "From the LBKx806 bot (now Lonespun), 11/21: a logo ask means a flat 1–2 color mark (lockup + icon). Tee graphics are separate and labeled as tee graphics. This goes in the Lonespun, Art and Marketing cards and the brand README. You skipped this card on 11/23.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Recon owns person, company and deal investigations (carried from 11/23)",
+   "summary": "Recon's card already says so (11/20). This adds the same line to Researcher's card and TEAM.md routing so the two don't overlap. You skipped this card on 11/23.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Old unsent rules: 24 cards from 10/26–11/09 (carried)",
+   "summary": "These never reached you. Do it = I send the first batch of 5 as an in-chat tap card this week, then one batch a week until they're cleared. Drop = retire all 24 and only re-raise one if the same correction comes back.",
+   "rec": "Drop. They're 3–5 weeks old, and anything that still matters will show up again as a new correction."
+  },
+  {
+   "text": "This week's one change: Monday lists come to you as in-chat tap cards first",
+   "summary": "Carried from 11/23 (skipped). The hosted page still has only one real Submit since 10/19, while in-chat cards get answered within the hour. Board and corrections lists would come to you in chat as Do it / Drop with a note. The page stays as a backup link. Alternative: keep the page first, and send a chat card only if there's no Submit by Tuesday noon.",
+   "rec": "Do it."
+  }
+ ]
+}
