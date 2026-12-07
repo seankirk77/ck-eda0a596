@@ -1,0 +1,20 @@
+{
+ "title": "Board decisions — Mon Dec 7, 2026",
+ "items": [
+  {
+   "text": "Turn on two-factor sign-in for Railway, in your own browser",
+   "summary": "Still off: Devil's Advocate checked the Railway account itself on 12/6 at 4:57 PM CT. Railway holds the PrintFlow database and every production key, and the shared computer also holds your full Railway sign-in. Turn it on in your own Railway tab (about 15 minutes, free). After that, Doc moves deploys to a project-only token, tests it, and then signs the shared computer out.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Collection notes for overdue accounts (31+ days)",
+   "summary": "Money owed for 31+ days rose $8,050.20 in a week (+18%), to $53,627.11 across 60 customers (QuickBooks, board/cfo-posted-2026-12-06.md). CFO first checks whether any top accounts already paid and the payment just isn't posted, because the bank feeds are still disconnected. Print Hybrid then drafts short notes, starting with Lubbock Christian School PTFA ($8,006.07). You send them. Free.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Name who does the daily Quatro care check, and have the Caldera job log exported once",
+   "summary": "Third week open. No bot can reach the RIP PCs, so 0 Caldera jobs got matched, and there are 0 logged care checks. The last verified wait was job #121669 at 48.5 hours. Someone at the RIP PC exports Caldera's job-log file once, and Print Hybrid matches it to PrintFlow.",
+   "rec": "Do it. Put the name in the note."
+  }
+ ]
+}
