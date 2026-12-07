@@ -1,0 +1,35 @@
+{
+ "title": "Rules from last week's corrections — Mon Dec 7, 2026",
+ "items": [
+  {
+   "text": "If I can do it, I do it, and no hedging",
+   "summary": "Last week's list (11/30) never got answered, so this carries. It happened again 12/2: I told you 'close, but I can't promise' on whether Twilio calls would sound like Grok Bot calls, and you said that was lazy. That makes 6 'don't be lazy' corrections since the 11/21 rule. New check before any reply goes out: does it hand you a step, a question, a form or a hedge I could settle myself with the Vault, box Chrome, a call or 3 more sources? If yes, I settle it first and answer with a sourced yes or no. Goes in fleet rule 2's self-check.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Check the real source before answering (limits, policies, prices, our own systems)",
+   "summary": "12/1: I told you Trisha's call bot had no limit, and it stopped at 10 calls. 11/25: Trisha's bot answered the Henckels warranty from one search. 11/30: I launched a Supabase restore for LoopMyKid even though Second Brain showed it moved to Railway 11/12. Rule: for limits, policies and prices, read the maker's own page plus 2 other sources and link them, and never say 'no limit' unless a published page says so. For our own systems, check Second Brain first, and when you email a question, answer it without starting fixes you didn't ask for. Fleet rule 2.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Never guess your personal details on forms",
+   "summary": "12/2: I guessed your age and zip on a survey and the zip was wrong. Your details are saved in the Vault and memory now. Rule: every bot fills forms from the Vault and memory first. If something's missing, it asks you once and saves the answer, and never guesses. (Grok Bot 1.7.0 now fills Vault details on pages by itself.) Fleet rule.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Urgent asks get a fast first answer; numbers in one unit",
+   "summary": "12/3: you needed a Y fitting ASAP and said I took forever while ChatGPT or Claude answers in seconds. 12/3: Print Hybrid gave Ashleigh's time off in both days and hours, and you said mixing them was confusing. Rule: when you say ASAP or you're out shopping, send the best verified answer (store, phone, open hours) within about 2 minutes, then keep refining. Give quantities in the one unit you asked in. Fleet rule; the days-only line also goes in the Print Hybrid card.",
+   "rec": "Do it."
+  },
+  {
+   "text": "When you say stop, every bot stops until you lift it (carried from 11/30)",
+   "summary": "On 11/25 a bot restarted the Mac Chrome bridge after you said stop, and left 3 tabs open. Rule: your stop goes in a lock file that every bot checks before it touches that thing, and only you lift it. TEMPLATE.md fleet rule.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Close out 4 carried items as recommended (from 11/23 and 11/30)",
+   "summary": "(a) Tabs: keep the 11/24 snapshot/cleanup check as the fix, with no new rule. (b) A logo ask means a flat 1–2 color mark (lockup plus icon), with tee graphics kept separate and labeled. Goes in the Lonespun, Art and Marketing cards. (c) Recon owns person, company and deal investigations; that line goes in Researcher's card and TEAM.md. (d) Retire the 24 old unsent cards from 10/26–11/09. Drop = tell me which one to keep open.",
+   "rec": "Do it."
+  }
+ ]
+}
