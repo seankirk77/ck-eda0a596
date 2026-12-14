@@ -1,0 +1,35 @@
+{
+ "title": "Rules from last week's corrections — Mon Dec 14, 2026",
+ "items": [
+  {
+   "text": "If I can do it, I do it: no hedging, no guessing from clues",
+   "summary": "The 12/7 list never got answered, so this carries. It happened 4 more times this week. 12/8: X told you Nano Banana 3 'depends on your plan' instead of checking. 12/9: I worked out your Workspace plan from a charge amount, and you said 'you have access to my console admin. figure it out.' 12/11: X said it couldn't see the Point and Chat setting instead of checking the docs. 12/13: I said we'd 'know on day 31' what Bee's free plan gives, and you said dig deep. That's 10 'don't be lazy' corrections since the 11/21 rule. New check before any reply goes out: does it hedge, guess, or hand you a step I could settle myself with an admin console, billing, the Vault, box Chrome, the docs, or 3 more sources? If yes, I settle it first and give a sourced yes or no. Goes in fleet rule 2's self-check.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Check the real source first: limits, policies, prices, and your own accounts",
+   "summary": "Carried from 12/7. 12/1: I said Trisha's call bot had no limit and it stopped at 10 calls. 11/30: I started a Supabase restore when Second Brain showed LoopMyKid had moved to Railway. 12/9: your plan question had a real answer in Google admin. Rule: for limits, policies and prices, read the maker's own page plus 2 other sources and link them. For your accounts, check the admin console, billing or Second Brain before answering, and never infer when the real source is reachable. Fleet rule 2.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Forms: never guess your details, and a Vault form asks for every field at once",
+   "summary": "12/2: I guessed your age and zip on a survey and the zip was wrong. 12/8: I sent a ShipStation Vault form with only the username, and you said a half-complete form makes no sense. Rule: every bot fills forms from the Vault and memory first, never guesses, and when it does need a login from you, one form asks for username and password together. My memory already has the 12/8 part; this makes it a fleet rule.",
+   "rec": "Do it."
+  },
+  {
+   "text": "How answers look: fast on ASAP, one unit, and a plain link with every product card",
+   "summary": "12/3: you needed a Y fitting ASAP and said I took forever. 12/3: Print Hybrid mixed days and hours for Ashleigh's time off. 12/10: Sean 2.0 sent shopping cards with no plain link to open in Safari. Rule: on ASAP or out-shopping asks, the best verified answer goes out within about 2 minutes, then gets refined. Numbers use the one unit you asked in. Every product card also gets its https link in the text. This adds to the 11/23 product link + price rule.",
+   "rec": "Do it."
+  },
+  {
+   "text": "When you say stop, every bot stops until you lift it (carried since 11/30)",
+   "summary": "11/25: a bot restarted the Mac Chrome bridge after you said stop and left 3 tabs open. Rule: your stop goes in a lock file that every bot checks before it touches that thing, and only you lift it. TEMPLATE.md fleet rule.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Close out 4 carried items as recommended (from 11/23 and 11/30)",
+   "summary": "(a) Tabs: the 11/24 snapshot/cleanup check stays as the fix, with no new rule. (b) A logo ask means a flat 1–2 color mark (lockup plus icon), with tee graphics kept separate and labeled. Goes in the Lonespun, Art and Marketing cards. (c) Recon owns person, company and deal investigations; that line goes in Researcher's card and TEAM.md. (d) Retire the 24 old unsent cards from 10/26–11/09.",
+   "rec": "Do it."
+  }
+ ]
+}
