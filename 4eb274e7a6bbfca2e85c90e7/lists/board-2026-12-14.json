@@ -1,0 +1,20 @@
+{
+ "title": "Board decisions — Mon Dec 14, 2026",
+ "items": [
+  {
+   "text": "Turn on two-factor sign-in for Railway, in your own browser",
+   "summary": "Still off, third week. Devil's Advocate checked the Railway account itself on 12/13 at 4:48 PM CT, and the shared computer still holds your full Railway sign-in. Railway holds the PrintFlow database and production keys. Doc's project-only token plan is ready: once you turn 2FA on (about 15 minutes, free), Doc tests the token on one deploy, then signs the shared computer out.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Collection notes for 3 overdue accounts ($16,650.58)",
+   "summary": "After the books catch-up, money owed 31+ days fell to $40,318.24 across 55 customers (it was $53,627.11). CFO checked: these three show no payment in QuickBooks: LCS PTFA $8,006.07, Slate Group $5,563.70, Southwest Hoops $3,080.81 (board/cfo-posted-2026-12-13.md). Print Hybrid drafts short notes, LCS PTFA first. You send them. Free.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Quatro care owner + one Caldera export by Mon 12/21, or stop tracking it",
+   "summary": "Fourth week open: no owner named, no Caldera job log, 0 jobs matched. Board tie, chair's call: one last ask. Put a name in the note and have someone at the RIP PC export Caldera's job log once by 12/21. If neither comes, the board closes it and DTF downtime stays unmeasured.",
+   "rec": "Name someone in the note, or Drop."
+  }
+ ]
+}
