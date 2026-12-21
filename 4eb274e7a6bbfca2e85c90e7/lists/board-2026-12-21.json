@@ -1,0 +1,20 @@
+{
+ "title": "Board decisions — Mon Dec 21, 2026",
+ "items": [
+  {
+   "text": "Book a 5-minute block to turn on Railway 2FA in your own browser",
+   "summary": "Still off as of 12/20 4:55 PM CT, and the shared computer still holds your full-scope Railway login (PrintFlow DB + production keys). The board voted to stop weekly reminders and book one 5-minute block with you instead. Once 2FA is on, Doc tests the project-only token on one deploy and signs the shared computer out. Free.",
+   "rec": "Drop a 5-min time in the note, or tap Do it."
+  },
+  {
+   "text": "Reconnect Lubbock National Bank (LNB) Plaid link + approve Southwest Hoops collection note ($3,080.81)",
+   "summary": "Good news: Slate Group ($0) and LCS PTFA ($13.13 left) paid in QuickBooks, cutting 31+ overdue A/R by 31.9% to $27,471.21. Of the original three, only Southwest Hoops ($3,080.81, inv #120340, 165 days past due) is still unpaid. Separately, the LNB Plaid link has been broken 17 days (since 12/3), leaving live bank cash blind. Print Hybrid is putting the Southwest Hoops draft on disk; you approve/send. Free.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Grant Recon read-only access to alexcia@, shelby@, carcie@, and info@",
+   "summary": "Two straight weeks with 0 of 8 matched lead-to-quote pairs because customer inquiries arrive in those four inboxes, which Recon can't see. Read-only access lets Recon measure email-arrival response speed without needing PrintFlow database access. Free.",
+   "rec": "Do it."
+  }
+ ]
+}
