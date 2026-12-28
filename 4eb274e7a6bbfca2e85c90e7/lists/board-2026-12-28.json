@@ -1,0 +1,30 @@
+{
+ "title": "Board decisions — Mon Dec 28, 2026",
+ "items": [
+  {
+   "text": "Turn on Railway 2FA (5 minutes, your own browser)",
+   "summary": "Still off as of 12/27 4:55 PM CT, no recovery codes, and the shared computer still holds your full-scope Railway login. Four weeks open. Any 5 minutes before Tue 1/5 works (today 8:00 AM CT is held). Then Doc tests a project-only token and signs the shared computer out. Free.",
+   "rec": "Put a time in the note, or tap Do it."
+  },
+  {
+   "text": "Reconnect Lubbock National Bank (LNB) in Plaid",
+   "summary": "Broken since 12/3 (26 days). Last bank read $78,723.48 on 12/2; QuickBooks shows $82,155.70 on 12/27. No live cash number until it's reconnected. Free.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Southwest Hoops: check your 9/9 thread, then send the collection note ($3,080.81)",
+   "summary": "Invoice #120340 is 172 days past due; their three earlier invoices are paid. The draft is ready at print-hybrid/southwest-hoops-collection-draft-20261227.md (unsent). Check whether they replied to your 9/9 payment request first.",
+   "rec": "Do it."
+  },
+  {
+   "text": "Year-end books: OK CFO to get a bookkeeper quote to reconcile Visa x1792 and clear uncategorized items",
+   "summary": "QuickBooks shows Visa x1792 at -$38,946.68, $12,596.70 in Ask My Accountant, and no 2026 depreciation. CFO gets a quote only; the fee comes back to you before anything is spent. Also flagged: UpLead $890 (12/25) and Rtx $3,905 (12/23) pending on Visa x1792; say in the note if either is unexpected.",
+   "rec": "Do it, and note any unexpected charge."
+  },
+  {
+   "text": "Give Recon read-only access to alexcia@ for Jan 4–8 only",
+   "summary": "Third straight week at 0 matched lead-to-quote pairs (0 of 2 this week). This narrows last week's four-inbox ask to one inbox for one week; Recon drops the ask if under half of quotes match. Free, read-only.",
+   "rec": "Do it or Drop."
+  }
+ ]
+}
